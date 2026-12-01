@@ -3,7 +3,7 @@
 **B.S. in Biochemistry and Biotechnology | North South University (NSU)**  
 **Research Interests:** Cancer Biology • Molecular Oncology • Epigenetics • Structural Bioinformatics • Molecular Diagnostics • 3D Organoid/MPS Models • Neurobiology
 
-![Mashiur Rahman - Academic & Scientific Portfolio](Mashiur%20Rahman%20-%20Academic%20Research%20Protfolio_2.jpg)
+![Mashiur Rahman - Academic & Scientific Portfolio](Mashiur%20Rahman%20-%20Academic%20Research%20Protfolio.jpg)
 
 ---
 
